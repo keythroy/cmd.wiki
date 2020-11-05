@@ -1,4 +1,4 @@
-# $ shell commands
+# $ command-line interface
 
 notes about different technologies   
 
