@@ -2,7 +2,9 @@
 
 notes about different technologies   
 
-### Maven
+### [GIT](https://github.com/keythroy/cmd/wiki/GIT)
+
+### [Maven](https://github.com/keythroy/cmd/wiki/MAVEN)
 
 ### Node 
 
