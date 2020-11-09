@@ -1,9 +1,11 @@
 
 ### Install & Package
 
-$ mvn clean package spring-boot:repackage
-
 $ mvn clean install --also-make
+
+### SpringBoot
+
+$ mvn spring-boot:run
 
 ### Clean cache & debug
 
@@ -19,11 +21,6 @@ $ mvn eclipse:eclipse
 
 $ mvn jpa-entity-generator:generateAll
 
-### SpringBoot
-
-$ mvn spring-boot:run
-
-$ mvn spring-boot:repackage
 
 ### GlashFish
 
