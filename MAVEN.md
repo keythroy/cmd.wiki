@@ -5,6 +5,16 @@ $ mvn clean package spring-boot:repackage
 
 $ mvn clean install --also-make
 
+### Clean cache & debug
+
+$ mvn clean dependency:tree
+
+$ mvn clean compile
+
+### Eclipse
+
+$ mvn eclipse:eclipse
+
 ### JPA
 
 $ mvn jpa-entity-generator:generateAll
