@@ -11,9 +11,9 @@ py -m pip install --upgrade pip
 pip install requests
 
 ### Python Virtual Enviroment
-#### create
+##### create
 py -m venv venv
-#### run
+##### start
 source venv/Scripts/activate
-#### installs package localy
-
+##### stop
+deactivate
