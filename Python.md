@@ -17,3 +17,6 @@ py -m venv venv
 source venv/Scripts/activate
 ##### stop
 deactivate
+
+### [Anaconda](https://github.com/keythroy/cmd/wiki/Anaconda)
+### [Jupyter](https://github.com/keythroy/cmd/wiki/Jupyter)
